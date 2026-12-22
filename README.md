@@ -3,7 +3,7 @@
 **Xudong Lai and [Siyu Liu](https://orcid.org/0009-0008-3992-4653)**  
 Preliminary Research Manuscript · Not peer reviewed · v1.0.0 · 22 December 2026
 
-[Read the paper](paper/main.pdf) · [Download the PDF](https://github.com/beiduoa620-jpg/exact-divergence-sets/releases/download/v1.0.0/exact-divergence-sets-v1.0.0.pdf) · [Release and LaTeX sources](https://github.com/beiduoa620-jpg/exact-divergence-sets/releases/tag/v1.0.0)
+[Read the paper](paper/main.pdf) · [Download the PDF](https://github.com/beiduoa620-jpg/exact-divergence-sets/releases/download/v1.0.0/exact-divergence-sets-v1.0.0.pdf) · [Release and LaTeX sources](https://github.com/beiduoa620-jpg/exact-divergence-sets/releases/tag/v1.0.0) · [Zenodo archive](https://zenodo.org/records/25534223)
 
 **Review status.** ChatGPT generated most of the text. Human checking and understanding cover most of Part I. The remaining material awaits human review. See the [AI disclosure](AI_USAGE.md).
 
@@ -30,6 +30,6 @@ The main file is [main.tex](paper/main.tex), and the bibliography is [references
 
 ## Citation
 
-Xudong Lai and Siyu Liu. *Exact Divergence Sets of Fourier Series*. Preprint, [version 1.0.0](https://github.com/beiduoa620-jpg/exact-divergence-sets/releases/tag/v1.0.0), 2026.
+Xudong Lai and Siyu Liu. *Exact Divergence Sets of Fourier Series*. Preprint, version 1.0.0. Zenodo, 2026. [https://doi.org/10.5281/zenodo.25534223](https://doi.org/10.5281/zenodo.25534223).
 
 [Citation metadata](CITATION.cff) · [License: CC BY 4.0](RIGHTS.md)

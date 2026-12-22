@@ -9,6 +9,7 @@ authors:
     orcid: "https://orcid.org/0009-0008-3992-4653"
 version: "1.0.0"
 date-released: "2026-12-22"
+doi: "10.5281/zenodo.25534223"
 url: "https://github.com/beiduoa620-jpg/exact-divergence-sets/releases/tag/v1.0.0"
 license: CC-BY-4.0
 preferred-citation:
@@ -21,6 +22,7 @@ preferred-citation:
       family-names: Liu
       orcid: "https://orcid.org/0009-0008-3992-4653"
   year: 2026
+  doi: "10.5281/zenodo.25534223"
   version: "1.0.0"
   notes: "Preliminary research manuscript. Not peer reviewed."
   url: "https://github.com/beiduoa620-jpg/exact-divergence-sets/releases/tag/v1.0.0"
