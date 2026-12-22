@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the preprint using the preferred citation below."
+title: "Exact Divergence Sets of Fourier Series"
+authors:
+  - given-names: Xudong
+    family-names: Lai
+  - given-names: Siyu
+    family-names: Liu
+    orcid: "https://orcid.org/0009-0008-3992-4653"
+version: "1.0.0"
+date-released: "2026-12-22"
+url: "https://github.com/beiduoa620-jpg/exact-divergence-sets/releases/tag/v1.0.0"
+license: CC-BY-4.0
+preferred-citation:
+  type: unpublished
+  title: "Exact Divergence Sets of Fourier Series"
+  authors:
+    - given-names: Xudong
+      family-names: Lai
+    - given-names: Siyu
+      family-names: Liu
+      orcid: "https://orcid.org/0009-0008-3992-4653"
+  year: 2026
+  version: "1.0.0"
+  notes: "Preliminary research manuscript. Not peer reviewed."
+  url: "https://github.com/beiduoa620-jpg/exact-divergence-sets/releases/tag/v1.0.0"
